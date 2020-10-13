@@ -69,7 +69,7 @@ For example:
 public class MyServiceConsumer : MonoBehaviour, IServiceConsumer<MyCustomMessageType>
 {
     //This method is invoked from the Toolkit on the MainThread.
-    public void ConsumeServiceItem(MyCustomMessageType msg){
+    public void ConsumeServiceItem(MyCustomMessageType msg, string serviceName){
         //Process the message
     }
 }
