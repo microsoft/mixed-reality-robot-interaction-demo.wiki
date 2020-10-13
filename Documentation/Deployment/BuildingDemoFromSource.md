@@ -1,7 +1,7 @@
 # 1.3 Building the Demo from Source
 
 This section explains precisely what steps you have to undertake to build all components from source.  
-Please make sure that all components described in [1.1.2 Required software to build from source](InstallingTheComponents.md) are installed.
+Please make sure that all components described in [1.1.2 Required software to build from source](InstallingTheComponents#112-required-software-to-build-from-source) are installed.
 
 ## 1.3.1 Cloning the repository
 
