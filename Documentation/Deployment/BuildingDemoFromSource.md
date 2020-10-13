@@ -1,7 +1,7 @@
 # 1.3 Building the Demo from Source
 
 This section explains precisely what steps you have to undertake to build all components from source.  
-Please make sure that all components described in [1.1.2 Required software to build from source](InstallingTheComponents.md) are installed.
+Please make sure that all components described in [1.1.2 Required software to build from source](InstallingTheComponents#112-required-software-to-build-from-source) are installed.
 
 ## 1.3.1 Cloning the repository
 
@@ -13,7 +13,6 @@ This will clone the docker folder and the Unity app itself.
 
 The docker image provided is based on another docker image we created for this demo. To create both of them yourself follow these steps:
 Docker base image:
-- 
 
 Docker final image `jackal_single`:
 After having cloned the repository do the following steps:
@@ -31,8 +30,7 @@ After having cloned the repository do the following steps:
 
 On Windows machines the WSL time might be unsynched with the OS time, which results in errors such as "the release file for package XYZ is not valid for another 50 minutes". If that is the case, then do the following: open a WSL2 terminal and execute `sudo apt-get install ntpdate && sudo ntpdate pool.ntp.org`. This will update the WSL2 linux's time and solve the issue. Re-run the commands above.
 
-### For Windows Installing XServer: 
-- 
+### For Windows Installing XServer:  
 - [Install](https://sourceforge.net/projects/vcxsrv/) and open a X-Server engine (e.g. X-launch) with these configs:
   - Disable native OpenGL
   - Disable access control (by checking the box)

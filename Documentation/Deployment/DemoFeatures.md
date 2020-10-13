@@ -33,10 +33,10 @@ If you do want to experience everything the exact same way as the HoloLens would
 
 ### Splash Screen and IP Address configuration
 
-![](../media/AndroidSplashScreen.jpeg =200x400)
-![](../media/AndroidIPScreen.jpeg =200x400)
+<img src="Documentation/media/AndroidSplashScreen.jpeg" width="200">
+<img src="Documentation/media/AndroidIPScreen.jpeg" width="200">
 
 ### Commanding the robot
 
-![](../media/AndroidDemo.jpeg =200x400)
-![](../media/AndroidRotationMode.jpeg =200x400)
+<img src="Documentation/media/AndroidDemo.jpeg" width="200">
+<img src="Documentation/media/AndroidRotationMode.jpeg" width="200">

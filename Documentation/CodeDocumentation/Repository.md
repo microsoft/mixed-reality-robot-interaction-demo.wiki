@@ -17,8 +17,6 @@
 There are a few important branches:
 
 - master: The up-to-date branch
-- build-from-source: Contains the full Unity App and docker DockerFiles that are configured to not pull images hosted online, but to build everything locally.
-- install: A branch containing all relase files.
 
 ## Directories
 
