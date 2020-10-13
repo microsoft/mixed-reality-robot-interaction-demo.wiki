@@ -36,6 +36,9 @@ On Windows machines the WSL time might be unsynched with the OS time, which resu
   - Disable access control (by checking the box)
   - no additional commands to start it
 
+
+<img src="Documentation/media/XServerLaunch.png" width="300">
+
 ## 1.3.3 Building the Unity App
 
 - Open the Unity project:
