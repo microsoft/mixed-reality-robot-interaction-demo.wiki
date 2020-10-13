@@ -35,7 +35,7 @@ On Windows machines the WSL time might be unsynched with the OS time, which resu
   - Disable native OpenGL
   - Disable access control (by checking the box)
   - no additional commands to start it
-
+  - All other options coming up during the launch of vcxsrv can be left at their defaults.
 
 <img src="Documentation/media/XServerLaunch.png" width="300">
 
