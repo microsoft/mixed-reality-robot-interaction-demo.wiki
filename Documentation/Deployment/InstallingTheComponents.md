@@ -3,7 +3,7 @@
 To run the demo you will need to install some applications. There are two tiers:
 
 - Required software to run the demo
-- Reuqired software to build from source
+- Required software to build from source
 
 ## 1.1.1 Required software to run the demo
 
@@ -12,7 +12,7 @@ Running the demo does not require alot of things.
 ### Docker
 
 - [Windows: How to install Docker-Desktop](https://docs.docker.com/docker-for-windows/install) : contains installer for docker-engine and docker-compose  
-It is highly suggested to install WSL2 on your Windows machine and enable the WSL2 Docker backend.
+It is highly suggested to install WSL2 on your Windows machine and [enable the WSL2 Docker backend](https://docs.docker.com/docker-for-windows/wsl/).
 - [macOS: How to install Docker-Desktop](https://docs.docker.com/docker-for-mac/install/) : contains installer for docker-engine and docker-compose
 - Ubuntu: Since Docker-Desktop is not available for linux, you'll have to install the docker engine and docker-compose individually.
   - Docker engine:
@@ -38,7 +38,7 @@ Enable the developer mode on HoloLens. This can be done by navigating to `Settin
 
 ### Demployment (optional but highly suggested)
 
-To download the code from GitHub we suggest using git. You probably have that installed anyways.  
+To download the code from GitHub we suggest using git. You probably have that installed anyways. This wiki uses git for the step by step instructions.  
 If not:
 [Here](https://git-scm.com/downloads) you can find all installers for the major operating systems.
 
