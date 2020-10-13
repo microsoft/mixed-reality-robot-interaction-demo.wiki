@@ -1,7 +1,7 @@
 # 1.2 Running the Demo from binaries
 
 This section describes how you can run the demo in the fastest way possible.  
-Please make sure that all components described in [1.1.1 Required software to run the demo](InstallingTheComponents.md) are installed.
+Please make sure that all components described in [1.1.1 Required software to run the demo](InstallingTheComponents#111-required-software-to-run-the-demo) are installed.
 
 ## 1.2.1 Run the docker containers
 
