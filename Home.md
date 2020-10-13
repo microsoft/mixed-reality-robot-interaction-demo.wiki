@@ -1,5 +1,5 @@
 # Microsoft IROS 2020 Demo 1 | Mixed Reality in Robotics
-<img src="../Documentation/media/MicrosoftLogo.png" width="150">
+<img src="Documentation/media/MicrosoftLogo.png" width="150">
 
 
 ---
