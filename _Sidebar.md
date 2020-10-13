@@ -1,4 +1,4 @@
-## 0. [Home](Main.md)
+## 0. [Home](Main)
 ## 1. How to get started  
  1.1 [Installing required components](InstallingTheComponents)  
  1.2 [Installing the demo from binaries](RunningDemoFromBinaries)  
