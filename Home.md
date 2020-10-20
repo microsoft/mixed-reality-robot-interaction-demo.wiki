@@ -8,7 +8,7 @@
 0. [Home](https://github.com/microsoft/mixed_reality_robot_interaction_demo/wiki)
 1. How to get started  
  1.1 [Installing required components](InstallingTheComponents)  
- 1.2 [Installing the demo from binaries](RunningDemoFromBinaries)  
+ 1.2 [Running the demo](RunningDemoFromBinaries)  
  1.3 [Building the demo from source](BuildingDemoFromSource)  
  1.4 [Demo features](DemoFeatures)  
 2. Architecture  
