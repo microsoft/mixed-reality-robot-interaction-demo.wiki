@@ -6,7 +6,7 @@ Please make sure that all components described in [1.1.2 Required software to bu
 ## 1.3.1 Cloning the repository
 
 When building from source you'll need the full repository.
-Clone the repository master branch using a git client or in a terminal using `git clone -b build-from-source https://www.github.com/microsoft/repo`  
+Clone the repository master branch using a git client or in a terminal using `git clone https://github.com/microsoft/mixed-reality-robot-interaction-demo`  
 This will clone the docker folder and the Unity app itself.
 
 ## 1.3.2 Building the docker images
