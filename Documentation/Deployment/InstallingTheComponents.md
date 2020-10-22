@@ -11,7 +11,7 @@ Running the demo does not require alot of things.
 
 ### Docker
 
-- [Windows: How to install Docker-Desktop](https://docs.docker.com/docker-for-windows/install) : contains installer for docker-engine and docker-compose  
+- [Windows: How to install Docker-Desktop](https://docs.docker.com/docker-for-windows/install): It contains the installer for the # # docker-engine  
 It is highly suggested to install WSL2 on your Windows machine and [enable the WSL2 Docker backend](https://docs.docker.com/docker-for-windows/wsl/).
 - [macOS: How to install Docker-Desktop](https://docs.docker.com/docker-for-mac/install/) : contains installer for docker-engine and docker-compose
 - Ubuntu: Since Docker-Desktop is not available for linux, you'll have to install the docker engine and docker-compose individually.
@@ -30,7 +30,7 @@ Depending on where you are planning to deploy the application to, you'll need to
 - Android:  
 You have to allow the installation of apps from unkown sources. This can easily be done by navigating to `Settings > Security > Unkown sources` and then enable the option.
 - iPhone:  
----ToDo---
+*iPhone support will be added during the first week of the IROS2020*
 - HoloLens 1 & 2:  
 Enable the developer mode on HoloLens. This can be done by navigating to `Settings > Updates & Security > For Developers` and confirm that the developer mode is activated.
 
@@ -50,7 +50,7 @@ If you also want to edit the project you'll **additionally to 1.1.1** have to in
 
 If you want to build the software from source, you'll need to install the Unity GameEngine version 2019.4.10f1. The easiest route is to install [Unity-Hub](https://unity3d.com/get-unity/download) and then to click on this [archive link](unityhub://2019.4.10f1/5311b3af6f69), which will open Unity-Hub with the correct version of Unity to open the project.
 
-Theoretically you would need to download and import [Microsoft Mixed Reality Toolkit (MRTK) v2.5](https://github.com/microsoft/MixedRealityToolkit-Unity/releases/tag/v2.5.0) but we did that for you already. The project you'll clone contains everything.
+Theoretically you would need to download and import [Microsoft Mixed Reality Toolkit (MRTK) v2.4](https://github.com/microsoft/MixedRealityToolkit-Unity/releases/tag/v2.4.0) but we did that for you already. The project you'll clone contains everything.
 
 **Deploying to platforms:** Depending on which platform you are planning to deploy your apps to, you'll also have to install this specific platform support. Read [here](https://docs.unity3d.com/Manual/PlatformSpecific.html) for more info.
 
