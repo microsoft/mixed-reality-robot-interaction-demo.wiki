@@ -22,7 +22,7 @@
  3.3 [How to extend the MR app](ExtendMRApp) 
 
 We would suggest that you first run the demo, such that you know what the rest of the docs are talking about.
-So first, head over to [1.1 Installing required components](placeholder) and make sure, that you are ready to go. Then deploy to a device and have some fun! After that head over to [2. Code Documentation](placeholder) and find out how you can utilize Microsoft's MR Cloud for your purposes.
+So first, head over to [1.1 Installing required components](InstallingTheComponents) and make sure, that you are ready to go. Then deploy to a device and have some fun! After that head over to [2. Code Documentation](Repository) and find out how you can utilize Microsoft's MR Cloud for your purposes.
 
 ---
 
