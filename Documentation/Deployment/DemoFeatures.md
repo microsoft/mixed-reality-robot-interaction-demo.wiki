@@ -29,6 +29,11 @@ If you do want to experience everything the exact same way as the HoloLens would
 
 ## 1.4.2 HoloLens Screenshots
 
+<img src="Documentation/media/HL_1.png" width="300">
+<img src="Documentation/media/HL_2.png" width="300">
+<img src="Documentation/media/HL_3.png" width="300">
+<img src="Documentation/media/HL_4.png" width="300">
+
 ## 1.4.3 Android Screenshots
 
 ### Splash Screen and IP Address configuration
@@ -40,3 +45,4 @@ If you do want to experience everything the exact same way as the HoloLens would
 
 <img src="Documentation/media/AndroidDemo.jpeg" width="200">
 <img src="Documentation/media/AndroidRotationMode.jpeg" width="200">
+
