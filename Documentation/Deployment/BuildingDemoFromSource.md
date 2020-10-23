@@ -19,7 +19,7 @@ After having cloned the repository do the following steps:
 - Navigate to the repository you just cloned into the folder `/docker/docker_single`
 - To build the container execute:  
   - Windows: `$ Get-Content Dockerfile | docker build - -t jackal_single`
-  - Ubuntu & macOS: `$ docker build -t jackal_complete`  
+  - Ubuntu & macOS: `$ docker build -t jackal_single`  
   - (Adding the  `--no-cache` argument forces docker to re-build the container)
 - To run the docker container:
   | OS | Description |
@@ -49,9 +49,9 @@ On Windows machines the WSL time might be unsynched with the OS time, which resu
 - Test that the app can run in edtor mode
   - Open the Scene "ManagerScene" under "Assets/Scenes/ManagerScene.scene"
   - The Hierarchy window should show something similar to this:  
-  ![Manager Scene Hierarchy Overview](../media/ManagerSceneHierarchy.png)
+  ![Manager Scene Hierarchy Overview](Documentation/media/ManagerSceneHierarchy.png)
   - Press `Play` at the center top of Unity. You should see something similar to this:  
-![](../media/ConfigSceneGameView.png =500x300)  
+![](Documentation/media/ConfigSceneGameView.png =500x300)  
 Maybe have a quick read on [how to simulate input using MRTK](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/InputSimulation/InputSimulationService.html#camera-control).
   - If that worked so far, everything seems to be installed and downloaded correctly.
 - Go to `File > Build Settings` and select your target platform. If you didn't install the correct platform support modules for Unity, it will show you a button to click on. If you have installed it, switch to the platform.
@@ -61,4 +61,4 @@ Maybe have a quick read on [how to simulate input using MRTK](https://microsoft.
 |--|--|--|
 | HoloLens 1&2 (UWP) | 1. Select UWP as a target platform <br> 2. Select a desired target folder (best not to put that into the repository)<br> 3. Wait for Unity to build ☕<br> 4. Open the generated Visual Studio Solution file (*.sln)<br> 5. Configure VS to `Release, AMDx64, Device`<br> 6. Hit `Debug` or `Run without Debugging`<br> 7. The app will auto-start on the HoloLens. You can also find the app installed on the device.<br>From now on you do not have to attach the HoloLens to the PC anymore to start the app. | [docs.microsoft.com](https://docs.microsoft.com/en-us/windows/mixed-reality/develop/unity/tutorials/holograms-100#export-to-the-visual-studio-solution) |
 | Android            | 1. Select Android as a target platform <br> 2. Hit "Build" and select a desired file-path with the extension ".apk".<br> The file does not have to exist yet.<br> 3. Wait for Unity to build ☕<br> 4. You can now copy the generated apk file onto your Android device<br> 5. Tap on the .apk file to install the app. Typically Android will warn you about security etc.<br> You can safely ignore these warnings.| [docs.Unity3D.com - Build for Android](https://docs.unity3d.com/Manual/android-sdksetup.html)
-| iOS                | (Full iPhone support is coming soon)<br> 1. Select iPhone as a target platform <br> 2. Select a folder for Unity to compile the XCode project to<br> 3. Open the XCode project and deploy it to an iPhone<br> 4. Wait<br> 5. Success! 💲<br> | [docs.Unity3D.com - Build fo iPhone](https://docs.unity3d.com/Manual/BuildSettingsiOS.html)
+| iOS                | (Full iPhone support is coming soon) | [docs.Unity3D.com - Build fo iPhone](https://docs.unity3d.com/Manual/BuildSettingsiOS.html)
