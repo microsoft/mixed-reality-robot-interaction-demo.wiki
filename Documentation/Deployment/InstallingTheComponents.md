@@ -11,7 +11,7 @@ Running the demo does not require alot of things.
 
 ### Docker
 
-- [Windows: How to install Docker-Desktop](https://docs.docker.com/docker-for-windows/install): It contains the installer for the # # docker-engine  
+- [Windows: How to install Docker-Desktop](https://docs.docker.com/docker-for-windows/install): It contains the installer for the docker-engine  
 It is highly suggested to install WSL2 on your Windows machine and [enable the WSL2 Docker backend](https://docs.docker.com/docker-for-windows/wsl/).
 - [macOS: How to install Docker-Desktop](https://docs.docker.com/docker-for-mac/install/) : contains installer for docker-engine and docker-compose
 - Ubuntu: Since Docker-Desktop is not available for linux, you'll have to install the docker engine and docker-compose individually.
