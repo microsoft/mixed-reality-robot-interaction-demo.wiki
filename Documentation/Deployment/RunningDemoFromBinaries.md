@@ -1,4 +1,4 @@
-# 1.2 Running the Demo from binaries
+# 1.2 Running the Demo
 
 This section describes how you can run the demo in the fastest way possible.  
 Please make sure that all components described in [1.1.1 Required software to run the demo](InstallingTheComponents#111-required-software-to-run-the-demo) are installed.
