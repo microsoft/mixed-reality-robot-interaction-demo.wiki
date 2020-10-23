@@ -13,11 +13,6 @@
 |      | Gazebo | [osrf/Gazebo](https://github.com/osrf/gazebo) |  | Apache
 |      | move_base | [ros-planning/navigation](https://github.com/ros-planning/navigation) |  | BSD
 
-## Branches
-
-There are a few important branches:
-
-- master: The up-to-date branch
 
 ## Directories
 
