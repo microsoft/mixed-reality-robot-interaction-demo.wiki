@@ -18,7 +18,7 @@ Optional: For Windows there are additional setup steps, if you want to have a gr
 
 ### Android
 
-1. Download the [Android Release](https://www.github.com/microsoft/release/android.zip) und unpack it
+1. Download the [Android Release](https://github.com/microsoft/mixed-reality-robot-interaction-demo/releases/tag/1.0) und unpack it
 2. Connect your android phone to your pc using a USB cable.
 3. Copy the file to your Android device and open it there. The installer will install the app and you can launch it.
 
@@ -28,14 +28,14 @@ Optional: For Windows there are additional setup steps, if you want to have a gr
 
 ### HoloLens 1 & 2
 
-To build the app for HoloLens you'll have to [install Visual Studio 2019](InstallingTheComponents.md).
+To build the app for HoloLens you'll have to [install Visual Studio 2019](InstallingTheComponents).
 
-1. Download the [HoloLens Release](https://github.com/microsoft/mixed_reality_robot_interaction_demo/releases/hololens2.zip) und unpack it
+1. Download the [HoloLens Release](https://github.com/microsoft/mixed-reality-robot-interaction-demo/releases/tag/1.0) und unpack it
 2. Connect your HoloLens to your PC.
 3. Open the Visual Studio Solution file (*.sln)
-4. Set the editor to `Release, ARM64, Device`
+4. Set the editor to `Release, x86, Device` for HoloLens 1 and `Release, ARM64, Device` for HoloLens 2
 5. Hit `Debug` or `Run without Debugging`
-6. The app will auto-start on HoloLens. Alternativley you can find the app under `all apps` witht the name "MS IROS Demo 2020"
+6. The app will auto-start on the HoloLens. Alternativley you can find the app under `all apps`. The app will have the Unity icon as an app icon.
 
 ## 1.2.3 Run the App
 
