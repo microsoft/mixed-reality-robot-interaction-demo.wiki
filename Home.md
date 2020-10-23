@@ -40,7 +40,7 @@ What you need for this demo:
 - A device to deploy apps (Android phone, iPhone, HoloLens (1 or 2), other MR devices)
 - That's it! **You do not need to have a robot**. We'll simulate that for you.
 
-This requires two main components: The robot and the MR environment. We provide the first using a docker image and the second using a Unity project and ready to go installers for Android and iOS. **The demo is built in a way that everybody (having the robot or not) can run it and play with its funcitonality using a simulated robot.** The demo uses the [clearpath Jackal](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) robot, but could use any other robot as well.
+This requires two main components: The robot and the MR environment. We provide the first using a docker image and the second using a Unity project and ready to go installers for Android and iOS. **The demo is built in a way that everybody (having the robot or not) can run it and play with its funcitonality using a simulated robot.** The demo uses the [Clearpath Jackal](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) robot, but could use any other robot as well.
 
 ---
 
