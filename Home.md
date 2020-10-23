@@ -36,20 +36,13 @@ This demo aimes to answer thes questions:
 
 What you need for this demo:
 
-- A computer with docker installed (either Windows, linux or macOS) (see [setup](/Deployment/InstallingTheComponents.md))
+- A computer with docker installed (either Windows, linux or macOS) (see [setup](InstallingTheComponents))
 - A device to deploy apps (Android phone, iPhone, HoloLens (1 or 2), other MR devices)
 - That's it! **You do not need to have a robot**. We'll simulate that for you.
 
 This requires two main components: The robot and the MR environment. We provide the first using a docker image and the second using a Unity project and ready to go installers for Android and iOS. **The demo is built in a way that everybody (having the robot or not) can run it and play with its funcitonality using a simulated robot.** The demo uses the [Clearpath Jackal](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) robot, but could use any other robot as well.
 
 ---
-
-In case you are looking for our **two talks**: Here are the links:
-
-1. Interacting with Robots in MR: [Some Link to the video 1](placeholder)
-2. Co-Localization between MR devices and robots: [Some Link to the video 2](placeholder)
-
-
 ## Support
 
 If you have issues running the demo please create an issue on our [GitHub repository](https://github.com/microsoft/mixed_reality_robot_interaction_demo/issues). We are more than happy to help out over there and to rapidly fix any issues that might arise due to unforeseen bugs 🐞
