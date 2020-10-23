@@ -51,7 +51,7 @@ On Windows machines the WSL time might be unsynched with the OS time, which resu
   - The Hierarchy window should show something similar to this:  
   ![Manager Scene Hierarchy Overview](Documentation/media/ManagerSceneHierarchy.png)
   - Press `Play` at the center top of Unity. You should see something similar to this:  
-<img src="Documentation\media\ConfigSceneGameView.png" width="300" height="500">
+<img src="Documentation/media/ConfigSceneGameView.png" width="500">
 Maybe have a quick read on [how to simulate input using MRTK](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/InputSimulation/InputSimulationService.html#camera-control).
   - If that worked so far, everything seems to be installed and downloaded correctly.
 - Go to `File > Build Settings` and select your target platform. If you didn't install the correct platform support modules for Unity, it will show you a button to click on. If you have installed it, switch to the platform.
