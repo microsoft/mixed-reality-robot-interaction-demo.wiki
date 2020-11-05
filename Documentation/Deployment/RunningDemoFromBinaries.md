@@ -24,7 +24,7 @@ Optional: For Windows there are additional setup steps, if you want to have a gr
 
 ### iPhone
 
-1. iPhone support is coming soon.
+1. iPhone users have to build the app from source. See [Building from source](https://github.com/microsoft/mixed-reality-robot-interaction-demo/wiki/BuildingDemoFromSource#133-building-the-unity-app)
 
 ### HoloLens 1 & 2
 
