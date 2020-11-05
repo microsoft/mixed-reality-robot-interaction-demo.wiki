@@ -29,14 +29,13 @@ Depending on where you are planning to deploy the application to, you'll need to
 
 - Android:  
 You have to allow the installation of apps from unkown sources. This can easily be done by navigating to `Settings > Security > Unkown sources` and then enable the option.
-- iPhone:  
-*iPhone support will be added during the first week of the IROS2020*
+- iPhone: No steps known/required.
 - HoloLens 1 & 2:  
 Enable the developer mode on HoloLens. This can be done by navigating to `Settings > Updates & Security > For Developers` and confirm that the developer mode is activated.
 
 ---
 
-### Demployment (optional but highly suggested)
+### Demployment (optional, but highly suggested)
 
 To download the code from GitHub we suggest using git. You probably have that installed anyways. This wiki uses git for the step by step instructions.  
 If not:
@@ -73,6 +72,9 @@ Visual Studio Code
 You can find the **download link** to both VS 2019 and VS Code [here](https://visualstudio.microsoft.com/de/downloads/).
 
 ---
+
+### XCode
+If you want to deploy the App to iPhones, you will need to install XCode. Try to download the newest version. You can find XCode in the app-store, or online on Apple's developer page. The developer website also has some older versions available.
 
 ### Git
 
