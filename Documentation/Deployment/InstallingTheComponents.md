@@ -73,8 +73,9 @@ You can find the **download link** to both VS 2019 and VS Code [here](https://vi
 
 ---
 
-### XCode
+### XCode  
 If you want to deploy the App to iPhones, you will need to install XCode. Try to download the newest version. You can find XCode in the app-store, or online on Apple's developer page. The developer website also has some older versions available.
+
 ----
 ### Git
 
