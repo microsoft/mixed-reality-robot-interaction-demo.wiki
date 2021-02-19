@@ -6,7 +6,7 @@
  1.4 [Demo features](DemoFeatures)  
 ## 2. Architecture  
  2.1 [Repository Overview](Repository)  
- 2.2 [ROS & networking](Ros&Networking)  
+ 2.2 [ROS & networking](Ros-&-Networking)  
  2.3 [ROS#](Ros-Sharp)  
  2.4 [Unity app architecture](UnityApp)  
 ## 3. Technology transfer  
