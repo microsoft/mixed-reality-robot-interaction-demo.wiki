@@ -18,7 +18,7 @@ $ catkin_make
 $ source /home/catkin_ws/devel/setup.bash
 ```
 
-2. Write a roslaunch file similar to [this one](https://github.com/EricVoll/jackal_description/blob/master/publish_description_jackal.launch)  
+2. Write a roslaunch file similar to [this one](https://github.com/EricVoll/ros-sharp/blob/master/ROS/file_server/launch/publish_description_turtlebot2.launch)  
 (This is the roslaunch file which was used to import Jackal into Unity) and place it in the launch directory of the file_server package. The roslaunch file has to:  
 
 - Start the file_server package, which will later allows Ros# to import stl files.
