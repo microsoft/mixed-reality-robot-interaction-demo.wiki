@@ -38,6 +38,7 @@ To build the app for HoloLens you'll have to [install Visual Studio 2019](Instal
 4. Set the editor to `Release, x86, Device` for HoloLens 1 and `Release, ARM64, Device` for HoloLens 2
 5. Hit `Debug` or `Run without Debugging`
 6. The app will auto-start on the HoloLens. Alternativley you can find the app under `all apps`. The app will have the Unity icon as an app icon.
+7. You'll have to place an asa_config file at the correct location. An explanation how to do that can be found [on YouTube](https://youtu.be/4G3wjPIs4Fc?t=1466). This decision was made because it is tricky to enter GUIDs using the HoloLens...
 
 ## 1.2.3 Run the App
 
